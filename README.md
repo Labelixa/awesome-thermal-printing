@@ -53,6 +53,7 @@ mode covers is decided by the vendor and can change between firmware versions.
 - **Labelixa** — render ZPL/EPL/TSPL/CPCL in the browser, lint it, convert
   between print densities, and call the same engine over an API or MCP:
   <https://labelixa.com>
+- **Linear barcode quiet-zone proof check** — compare both blank margins on a label proof with the supplied module counts, measured module width, and measurement bounds: <https://kit.chcbz.net/tools/linear-barcode-quiet-zone-proof/>
 - **zint** — open-source barcode encoder (library + CLI) covering most 1D and
   2D symbologies: <https://zint.org.uk>
 - **ZXing / zxing-cpp** — barcode decoders; the practical way to read back what
