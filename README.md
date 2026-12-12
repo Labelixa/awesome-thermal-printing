@@ -48,6 +48,8 @@ mode covers is decided by the vendor and can change between firmware versions.
 - **BinaryKits.Zpl** (.NET) — ZPL parser, analyzer and renderer as a library;
   useful when the preview has to happen inside your own application:
   <https://github.com/BinaryKits/BinaryKits.Zpl>
+- **FormatFinch ZPL Graphics Extractor** — extract stored ~DG and inline ^GF
+  bitmaps as PNG files locally in a browser: <https://formatfinch.com/tools/zpl-graphics/>
 - **Labelary** — the long-standing ZPL viewer and rendering API:
   <https://labelary.com>
 - **Labelixa** — render ZPL/EPL/TSPL/CPCL in the browser, lint it, convert
