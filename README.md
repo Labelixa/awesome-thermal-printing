@@ -142,6 +142,9 @@ same counter.
   printer dots, so a 203 dpi layout prints two-thirds size on a 300 dpi head.
 - Preview before you print, and preview at the printer's density: a label
   that looks right at 8 dpmm can clip at 12 dpmm.
+- Print a [thermal label test sheet](https://freeprintertestpage.com/thermal-label-printer-test/)
+  at actual size on the stock you use. Check the edges for clipping and the
+  solid black area for white streaks before running a batch.
 
 ## Example and reference repositories
 
