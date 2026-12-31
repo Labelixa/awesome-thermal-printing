@@ -50,6 +50,8 @@ mode covers is decided by the vendor and can change between firmware versions.
   <https://github.com/BinaryKits/BinaryKits.Zpl>
 - **Labelary** — the long-standing ZPL viewer and rendering API:
   <https://labelary.com>
+- **Label Inspector** — preview ZPL locally in a browser and inspect GS1 fields
+  in the label’s barcodes: <https://labelinspector.org/zpl-viewer/>
 - **Labelixa** — render ZPL/EPL/TSPL/CPCL in the browser, lint it, convert
   between print densities, and call the same engine over an API or MCP:
   <https://labelixa.com>
